@@ -1,0 +1,80 @@
+% === TABLE I: IEEE DOUBLE-COLUMN CALIBRATION EQUITY ===
+\begin{table*}[t]
+\centering
+\caption{Spatial Calibration Equity at 20\% Missingness (Nominal 90\% Target, 30-Seed Mean; $\Delta\text{PICP}_{90}$ Shows Mean $\pm$ SD).}
+\label{tab:calibration_equity}
+\begin{tabular}{lllcccccc}
+\toprule
+Dataset & Mask & Method & $\text{PICP}_{90}$ (\%) & Core (\%) & Periph (\%) & $\Delta\text{PICP}_{90}$ (pp) $\downarrow$ & $\text{MPIW}_{90}$ & Winkler $\downarrow$ \\
+\midrule
+METR-LA & MCAR & Gaussian & 90.58 & 89.67 & 92.26 & 2.59 $\pm$ 0.12 & 17.45 & 26.61 \\
+METR-LA & MCAR & SCP & 89.71 & 88.75 & 91.48 & 2.74 $\pm$ 0.11 & 16.62 & 26.59 \\
+METR-LA & MCAR & ERLT-36 & 89.77 & 89.03 & 91.14 & 2.10 $\pm$ 0.11 & 16.02 & 25.62 \\
+METR-LA & MCAR & M-ERLT & 89.80 & 89.74 & 89.89 & 0.17 $\pm$ 0.10 & 16.03 & 25.56 \\
+METR-LA & MCAR & \textbf{SA-ACI} & 90.04 & 90.04 & 90.05 & \textbf{0.03 $\pm$ 0.02} & 16.30 & \textbf{24.96} \\
+\midrule
+METR-LA & MAR & Gaussian & 90.73 & 89.33 & 91.65 & 2.31 $\pm$ 0.12 & 17.21 & 26.36 \\
+METR-LA & MAR & SCP & 89.74 & 88.26 & 90.72 & 2.46 $\pm$ 0.13 & 16.27 & 26.34 \\
+METR-LA & MAR & ERLT-36 & 89.79 & 88.59 & 90.59 & 2.00 $\pm$ 0.13 & 15.81 & 25.48 \\
+METR-LA & MAR & M-ERLT & 89.81 & 89.73 & 89.87 & 0.18 $\pm$ 0.14 & 15.81 & 25.43 \\
+METR-LA & MAR & \textbf{SA-ACI} & 90.03 & 90.01 & 90.04 & \textbf{0.04 $\pm$ 0.03} & 16.13 & \textbf{24.90} \\
+\midrule
+METR-LA & BLOCK & Gaussian & 90.78 & 89.39 & 92.24 & 2.85 $\pm$ 0.24 & 20.93 & 32.33 \\
+METR-LA & BLOCK & SCP & 89.81 & 88.32 & 91.38 & 3.06 $\pm$ 0.25 & 19.71 & 32.29 \\
+METR-LA & BLOCK & ERLT-36 & 89.86 & 88.60 & 91.18 & 2.57 $\pm$ 0.21 & 18.79 & 30.85 \\
+METR-LA & BLOCK & M-ERLT & 89.89 & 89.79 & 89.99 & 0.27 $\pm$ 0.22 & 18.80 & 30.75 \\
+METR-LA & BLOCK & \textbf{SA-ACI} & 90.04 & 90.03 & 90.05 & \textbf{0.05 $\pm$ 0.04} & 19.14 & \textbf{29.77} \\
+\midrule
+METR-LA & MNAR & Gaussian & 87.25 & 86.24 & 89.34 & 3.10 $\pm$ 0.08 & 50.77 & 74.40 \\
+METR-LA & MNAR & SCP & 89.69 & 88.85 & 91.46 & 2.61 $\pm$ 0.07 & 55.57 & 73.69 \\
+METR-LA & MNAR & ERLT-36 & 89.31 & 89.44 & 89.05 & 0.40 $\pm$ 0.10 & 41.10 & 54.45 \\
+METR-LA & MNAR & M-ERLT & 89.30 & 89.82 & 88.22 & 1.60 $\pm$ 0.16 & 41.14 & 54.49 \\
+METR-LA & MNAR & \textbf{SA-ACI} & 90.27 & 90.37 & 90.07 & \textbf{0.30 $\pm$ 0.05} & 42.64 & \textbf{54.38} \\
+\midrule
+PEMS-BAY & MCAR & Gaussian & 92.14 & 92.40 & 91.67 & 0.73 $\pm$ 0.07 & 12.63 & 19.10 \\
+PEMS-BAY & MCAR & SCP & 90.31 & 90.56 & 89.85 & 0.71 $\pm$ 0.07 & 11.09 & 18.91 \\
+PEMS-BAY & MCAR & ERLT-36 & 90.13 & 90.53 & 89.39 & 1.14 $\pm$ 0.08 & 10.31 & 17.99 \\
+PEMS-BAY & MCAR & M-ERLT & 90.14 & 90.47 & 89.52 & 0.95 $\pm$ 0.11 & 10.31 & 17.98 \\
+PEMS-BAY & MCAR & \textbf{SA-ACI} & 90.02 & 90.02 & 90.01 & \textbf{0.02 $\pm$ 0.01} & 10.38 & \textbf{17.33} \\
+\midrule
+PEMS-BAY & MAR & Gaussian & 92.02 & 92.49 & 91.71 & 0.77 $\pm$ 0.06 & 12.77 & 19.60 \\
+PEMS-BAY & MAR & SCP & 90.09 & 90.54 & 89.80 & 0.74 $\pm$ 0.07 & 11.13 & 19.42 \\
+PEMS-BAY & MAR & ERLT-36 & 89.90 & 90.67 & 89.39 & 1.28 $\pm$ 0.09 & 10.41 & 18.51 \\
+PEMS-BAY & MAR & M-ERLT & 89.91 & 90.52 & 89.50 & 1.02 $\pm$ 0.10 & 10.41 & 18.50 \\
+PEMS-BAY & MAR & \textbf{SA-ACI} & 90.02 & 90.02 & 90.02 & \textbf{0.02 $\pm$ 0.01} & 10.69 & \textbf{17.82} \\
+\midrule
+PEMS-BAY & BLOCK & Gaussian & 92.14 & 92.64 & 91.61 & 1.03 $\pm$ 0.15 & 16.45 & 25.20 \\
+PEMS-BAY & BLOCK & SCP & 90.13 & 90.64 & 89.59 & 1.05 $\pm$ 0.16 & 14.23 & 24.94 \\
+PEMS-BAY & BLOCK & ERLT-36 & 89.94 & 90.60 & 89.25 & 1.35 $\pm$ 0.18 & 13.25 & 23.62 \\
+PEMS-BAY & BLOCK & M-ERLT & 89.95 & 90.46 & 89.40 & 1.06 $\pm$ 0.17 & 13.25 & 23.62 \\
+PEMS-BAY & BLOCK & \textbf{SA-ACI} & 90.02 & 90.03 & 90.00 & \textbf{0.06 $\pm$ 0.04} & 13.60 & \textbf{22.66} \\
+\midrule
+PEMS-BAY & MNAR & Gaussian & 89.05 & 89.64 & 87.99 & 1.65 $\pm$ 0.07 & 42.35 & 60.89 \\
+PEMS-BAY & MNAR & SCP & 91.61 & 92.27 & 90.44 & 1.82 $\pm$ 0.07 & 47.63 & 61.07 \\
+PEMS-BAY & MNAR & ERLT-36 & 90.26 & 90.85 & 89.23 & 1.62 $\pm$ 0.07 & 27.11 & 36.21 \\
+PEMS-BAY & MNAR & M-ERLT & 90.29 & 90.60 & 89.73 & 0.87 $\pm$ 0.09 & 27.12 & 36.18 \\
+PEMS-BAY & MNAR & \textbf{SA-ACI} & 89.74 & 89.61 & 89.98 & \textbf{0.37 $\pm$ 0.04} & 26.55 & \textbf{35.83} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% === TABLE II: MNAR BOUNDARY & EDGE RUNTIME ===
+\begin{table}[t]
+\centering
+\caption{MNAR Censoring Boundary Across Missingness Rates (10\%--40\%, 10-Seed Sweep; 20\% Matches 30-Seed Table I) and Streaming Edge Latency.}
+\label{tab:mnar_boundary}
+\begin{tabular}{lccccccc}
+\toprule
+Dataset & $p_{\text{miss}}$ & MAR ACI & MNAR SCP & MNAR ACI & SCP Wink. & ACI Wink. & ms/step \\
+\midrule
+METR-LA & 10\% & 90.03 & 90.21 & 90.69 & 80.25 & 65.77 & 0.127 \\
+METR-LA & 20\% & 90.03 & 89.69 & 90.27 & 73.69 & 54.38 & 0.127 \\
+METR-LA & 30\% & 90.03 & 89.34 & 90.10 & 69.05 & 48.08 & 0.127 \\
+METR-LA & 40\% & 90.03 & 89.04 & 90.03 & 65.75 & 44.63 & 0.127 \\
+PEMS-BAY & 10\% & 90.01 & 91.79 & 89.69 & 68.60 & 47.87 & 0.160 \\
+PEMS-BAY & 20\% & 90.02 & 91.61 & 89.74 & 61.07 & 35.83 & 0.160 \\
+PEMS-BAY & 30\% & 90.02 & 91.39 & 89.85 & 56.16 & 30.57 & 0.160 \\
+PEMS-BAY & 40\% & 90.02 & 91.25 & 89.91 & 52.35 & 27.93 & 0.160 \\
+\bottomrule
+\end{tabular}
+\end{table}
